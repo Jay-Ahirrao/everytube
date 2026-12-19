@@ -17,7 +17,7 @@ connectDB()
     })
 })
 .catch((error)=>{
-console.log(`MONGODB_URI:${process.env.MONGODB_URI}`);
+// console.log(`MONGODB_URI:${process.env.MONGODB_URI}`);
 
     console.log("Connection Failed to MONGODB !!!",error);
 })
